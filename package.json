@@ -18,7 +18,7 @@
     "esbuild-node-externals": "^1.8.0",
     "eslint": "^8.43.0",
     "eslint-config-airbnb-base": "^15.0.0",
-    "eslint-plugin-import": "^2.25.4",
+    "eslint-plugin-import": "^2.32.0",
     "get-tsconfig": "^4.8.1",
     "glob": "^11.0.0",
     "sass": "^1.81.0",
