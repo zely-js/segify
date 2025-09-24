@@ -21,7 +21,7 @@
     "eslint-plugin-import": "^2.25.4",
     "get-tsconfig": "^4.8.1",
     "glob": "^11.0.0",
-    "sass": "^1.81.0",
+    "sass": "^1.93.2",
     "serpack": "^0.0.3",
     "typescript": "^5.5.4",
     "vite-tsconfig-paths": "^4.3.2",
